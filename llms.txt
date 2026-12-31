@@ -1,0 +1,23 @@
+# Four-quench calibration
+
+> Calibrated global shifts reveal signed couplings and static assignment errors
+> from occupation data at one fixed short duration.
+
+## Choose a question
+
+- [Overview](README.md) states what can be measured and how many shots it takes.
+- [Experiment](science/README.md) gives the bounded-degree model and control assumptions.
+- [Response](science/response.md) derives the site expansion, overlap phase and uniform error bounds.
+- [Inference](science/inference.md) proves stability, both shot bounds and the setting obstruction.
+- [Computation](science/computation.md) gives the local-series and projection construction.
+
+## Study and verification
+
+- [Learning map](learning/README.md) follows a path from one drive to the full inverse.
+- [Reading bridge](learning/bridge.md) fixes the factor of two in the detuning convention.
+- [References](references/README.md) separate experimental motivation and mathematical inputs.
+- [Verification](verification/README.md) compares a full matrix exponential to the leading inverse and corrections.
+
+Three preassigned settings fail already on an isolated spin with four interior parameters.
+The shot law fixes duration and permits a global shift of two pi divided by duration.
+State preparation and control are trusted. Detector drift and coherent readout errors fall outside the model.
