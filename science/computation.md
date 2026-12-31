@@ -14,7 +14,7 @@ The composite map satisfies
 
 ```math
 T(M_t(\theta))=\theta+e_t(\theta),\qquad
-\operatorname{Lip}(e_t)\le C t .
+\mathrm{Lip}(e_t)\le C t .
 ```
 
 Indeed write the error as the integral of the derivative of $`T`$ along
